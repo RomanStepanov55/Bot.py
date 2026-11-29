@@ -1,1 +1,0 @@
-GitHub connector test file. Temporary; created and cleaned up during permission testing on 2026-11-30.
